@@ -55,7 +55,7 @@
 
 使用[HACS](https://hacs.xyz/)或[手动下载安装](https://github.com/WeiYang1982/bj_water/releases)
 
-**注意：本集成需求`Home Assistant`最低版本为`2026.8`**
+**注意：本集成需求`Home Assistant`最低版本为`2026.7`**
 
 ### 配置
 1. 在「设置 - 设备与服务 - 添加集成」中搜索「北京水费」
