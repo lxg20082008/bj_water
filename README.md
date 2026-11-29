@@ -87,6 +87,8 @@ UPDATE_INTERVAL = timedelta(days=1)
  - **第一阶梯总用量**  sensor.xxx_total_usage
  - **第一阶梯剩余**   sensor.xxx_first_step_left
  - **第二阶梯剩余**  sensor.xxx_second_step_left
+ - **水费信息（聚合）**  sensor.xxx_info
+     - 额外属性: `monthlist`（月度用水量/水费）、`yearlist`（年度用水量/水费）、`daylist`，供 electricity-info-card 能源精灵卡片使用
  - **历史账单周期费用**   sensor.xxx_2023_02_01_fee
      - 额外属性: 缴费状态、缴费日期、总水费、水资源费、污水处理费、水费
  - **历史账单周期用量**   sensor.xxx_2023_02_01_usage
